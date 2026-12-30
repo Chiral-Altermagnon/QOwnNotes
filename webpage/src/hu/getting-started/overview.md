@@ -34,6 +34,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
 - Support for **hierarchical note tagging** and **note subfolders**
   - Includes moving and reorganizing subfolders with link updates and selective subfolder visibility
 - Optional **wiki-style note links** like `[[Note]]` with autocomplete, heading anchors, aliases, backlinks, and refactoring support
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - Optional **encryption** of notes, AES-256 is built in, or you can use custom encryption methods like **[Keybase.io](https://keybase.io/)** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) or **PGP** ([encryption-pgp.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml))
 - The **notes folder** can be **freely chosen** (multiple note folders can be used)
 - **Searching parts of words** in notes is possible and search results are highlighted in the notes
@@ -52,7 +53,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
   - Includes **inline image previews**, **Markdown heading folding**, and optional hiding of Markdown formatting syntax
 - **Dark mode theme support** with live switching and custom **color modes** with their own **accent color**
 - **Theming support** for the **Markdown syntax highlighting**
-- Minden **panel tetszőlegesen elhelyezhető**, akár **lebeghet** vagy **teljesen dokkolható**
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - Támogatja a **freedesktop téma ikonokat**, használhatja a QOwnNotes programot a **natív asztali ikonokkal** és a kedvenc **sötét asztali témájával**
 - **Figyelemelterelés mentes mód**, **teljes képernyős mód** és **Írógép mód**
 - **Sorszám**

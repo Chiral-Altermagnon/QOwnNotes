@@ -5,6 +5,7 @@
 ### A főablakban
 
 - <kbd>Ctrl</kbd> + <kbd>N</kbd> új jegyzetet hoz létre az aktuális dátummal és idővel a névben
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> új jegyzetet hoz létre egy új lapon
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> lehetővé teszi a jegyzetek keresését (a jegyzet nevében és tartalmában)
 - <kbd>Alt</kbd> + <kbd>F</kbd> lehetővé teszi jegyzetek keresését (a jegyzet és tartalma nevében)
@@ -120,6 +121,7 @@
 ### A főablakban
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> új jegyzetet hoz létre az aktuális dátummal és idővel a névben
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> új jegyzetet hoz létre egy új lapon
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> lehetővé teszi jegyzetek keresését (a jegyzet és tartalma nevében)
 - A <kbd>⌃ Ctrl</kbd> + <kbd>F</kbd> segítségével jegyzeteket kereshet az összes címkében/almappában

@@ -5,6 +5,7 @@
 ### In het hoofdvenster
 
 - <kbd>Ctrl</kbd> + <kbd>N</kbd> maakt een nieuwe notitie met de huidige datum en tijd in de naam
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>U</kbd> doorloopt de gevallen van de geselecteerde tekst
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> laat je naar noten zoeken (in de naam van de notitie en de inhoud ervan)
 - <kbd>Alt</kbd> + <kbd>F</kbd> laat je zoeken naar notities in alle tags / submappen
@@ -120,6 +121,7 @@
 ### In het hoofdvenster
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> maakt een nieuwe notitie met de huidige datum en tijd in de naam
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> erstellt eine neue Notiz in einem neuen Tab
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> laat je naar noten zoeken (in de naam van de notitie en de inhoud ervan)
 - <kbd>⌃ Ctrl</kbd> + <kbd>F</kbd> laat je zoeken naar notities in alle tags / submappen

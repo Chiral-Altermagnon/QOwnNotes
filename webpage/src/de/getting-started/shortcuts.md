@@ -5,6 +5,7 @@
 ### Im Hauptfenster
 
 - <kbd>Strg</kbd> + <kbd>N</kbd> erstellt eine neue Notiz mit dem aktuellen Datum und der aktuellen Uhrzeit im Namen
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>Strg</kbd> + <kbd>⇧ Umschalt</kbd> + <kbd>N</kbd> erstellt eine neue Notiz in einem neuen Tab
 - Mit <kbd>Strg</kbd> + <kbd>⇧ Umschalt</kbd> + <kbd>F</kbd> können Sie nach Notizen suchen (im Namen der Notiz und ihren Inhalten)
 - Mit <kbd>Alt</kbd> + <kbd>F</kbd> können Sie in allen Schlagwörtern / Unterordnern nach Notizen suchen
@@ -120,6 +121,7 @@
 ### Im Hauptfenster
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> erstellt eine neue Notiz mit dem aktuellen Datum und der Uhrzeit im Namen
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Umschalt</kbd> + <kbd>N</kbd> erstellt eine neue Notiz in einem neuen Tab
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Umschalt</kbd> + <kbd>F</kbd> lässt Sie nach Notizen suchen (im Namen der Notiz und ihren Inhalten)
 - <kbd>⌃ Ctrl</kbd> + <kbd>F</kbd> ermöglicht die Suche nach Notizen in allen Schlagwörtern / Unterordnern

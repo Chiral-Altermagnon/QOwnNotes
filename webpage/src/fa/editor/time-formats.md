@@ -1,8 +1,6 @@
 # قالب های زمانی:
 
-هنگام درج زمان کنونی در یک یادداشت می ‌توانید از قالب زمانی خود استفاده کنید.
-
-می توانید از این صفحه برای ایجاد قالب زمانی پیش فرض و شخصی استفاده کنید. می توانید آن رشته را در _یادداشت_>_ تنظیمات_>_ ویرایشگر_>_ درج زمان کنونی وارد کنید.</p>
+Use the expressions below to build a date and time format for the _Insert current date and time_ action. Enter it in _Note_ > _Settings_ > _Editor_ > _Insert current date and time_. If you leave the format empty, the action inserts only the date in your system's short format.
 
 ## اصطلاحات مربوط به تاریخ
 
@@ -66,10 +64,8 @@ A
 | `hh:mm:ss.zzz`     | 14:13:09.042     |
 | `h:m:s ap`         | 2:13:9 pm        |
 
+می توانید از این صفحه برای ایجاد قالب زمانی پیش فرض و شخصی استفاده کنید. می توانید آن رشته را در _یادداشت_>_ تنظیمات_>_ ویرایشگر_>_ درج زمان کنونی وارد کنید.</p>
+
 ::: tip Info
 برای اطلاعات بیشتر در مورد قالب های زمانی نگاهی به [مستندات Qt ](http://doc.qt.io/qt-5/qdatetime.html#toString) بیندازید.
-:::
-
-::: tip
-در صورت نیاز به عملیات پیچیده تر به منظور دستیابی به زمان کنونی، لطفاً ایجاد یک [فعالیت سفارشی](../scripting/methods-and-objects.md#registering-a-custom-action) را در نظر داشته باشید.
 :::

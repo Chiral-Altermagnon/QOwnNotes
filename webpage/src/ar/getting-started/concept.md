@@ -135,6 +135,20 @@ graph TB
 - تستطيع استخدام أي محرر نصوص تريده بجانب QOwnNotes لعرض أو تعديل ملفات ملاحظاتك
 - **زامن ملاحظاتك** مع الأجهزة الأخرى (الحاسوب والمحمول) باستخدام عميل مزامنة [Nextcloud](https://nextcloud.com/) أو [ownCloud](https://owncloud.org/) مع&nbsp;خادمك
 
+### Symlinks to external notes and folders
+
+By default, notes and subfolders linked to locations outside the note folder are hidden. Links whose targets stay inside the note folder continue to work.
+
+To edit external Markdown files through symlinks, select the note folder in **Settings → Note folders** and enable **Allow external symlinks (unsafe)**. For linked directories, also enable **Use note subfolders**. The permission applies only to that note folder and takes effect after closing settings.
+
+::: warning
+Enable this only for trusted note folders. Editing or renaming a note inside a linked
+directory modifies the external files. Links received through syncing or shared repositories
+can point to sensitive files. Other path security checks remain enabled.
+:::
+
+Deleting a symlinked subfolder removes only the link, not the target directory. Broken links and recursive directory links are not shown.
+
 ## إضافة متصفح QOwnNotes
 
 يمكنك استخدام QOwnNotes لإدارة **إشارات المتصفح المرجعية** أو كـ**مقص ويب**.

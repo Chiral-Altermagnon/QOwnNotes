@@ -5,6 +5,7 @@
 ### W głównym oknie
 
 - <kbd>Ctrl</kbd> + <kbd>N</kbd> tworzy nową notatkę z bieżącą datą i godziną w nazwie KONTEKST
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> tworzy nową notatkę w nowej karcie
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> umożliwia wyszukiwanie notatek (w nazwie notatki i jej treści)
 - <kbd>Alt</kbd> + <kbd>F</kbd> umożliwia wyszukiwanie notatek we wszystkich tagach / podfolderach
@@ -120,6 +121,7 @@
 ### W głównym oknie
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> tworzy nową notatkę z bieżącą datą i godziną w nazwie
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> tworzy nową notatkę w nowej karcie
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> umożliwia wyszukiwanie notatek (w nazwie notatki i jej treści)
 - <kbd>⌃ Ctrl</kbd> + <kbd>F</kbd> umożliwia wyszukiwanie notatek we wszystkich tagach / podfolderach

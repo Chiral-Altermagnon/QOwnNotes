@@ -1,8 +1,6 @@
 # Zeitformate
 
-Sie können Ihr eigenes Zeitformat verwenden, wenn Sie die aktuelle Zeit in eine Notiz einfügen.
-
-Sie können diese Seite benutzen, um ein persönliches Standardzeitformat zu erstellen. Die String können Sie unter _Notiz_ > _Einstellungen_ > _Editor_ > _Aktuelle Uhrzeit einfügen_ eingeben.
+Use the expressions below to build a date and time format for the _Insert current date and time_ action. Enter it in _Note_ > _Settings_ > _Editor_ > _Insert current date and time_. If you leave the format empty, the action inserts only the date in your system's short format.
 
 ## Ausdrücke für das Datum
 
@@ -47,10 +45,8 @@ Sie können diese Seite benutzen, um ein persönliches Standardzeitformat zu ers
 | `hh:mm:ss.zzz`     | 14:13:09.042     |
 | `h:m:s ap`         | 2:13:9 pm        |
 
+Sie können diese Seite benutzen, um ein persönliches Standardzeitformat zu erstellen. Die String können Sie unter _Notiz_ > _Einstellungen_ > _Editor_ > _Aktuelle Uhrzeit einfügen_ eingeben.
+
 ::: tip Info
 Werfen Sie einen Blick auf die [Qt Documentation](http://doc.qt.io/qt-5/qdatetime.html#toString) für mehr Informationen bezüglich Zeitformaten.
-:::
-
-::: tip
-Falls Sie komplexere Operationen benötigen, um die aktuelle Uhrzeit auszugeben, überlegen Sie eine [benutzerdefinierte Funktion](../scripting/methods-and-objects.md#registering-a-custom-action) zu erstellen.
 :::

@@ -18,7 +18,7 @@ dnf config-manager addrepo --from-repofile=https://download.opensuse.org/reposit
 dnf install qownnotes
 ```
 
-위 코드에서 사용 중인 Fedora 버전으로 `Fedora_42` 부분을 변경합니다 (예: `Fedora_41`, `Fedora_Rawhide`  등).
+Replace `Fedora_42` in the command with the repository for your Fedora release. For Fedora 45, use `Fedora_45` once packages are published in the [QOwnNotes repository index](https://download.opensuse.org/repositories/home:/pbek:/QOwnNotes/). For Fedora Rawhide, use `Fedora_Rawhide`.
 
 ## Config-manager dnf 플러그인이 있는 시스템
 

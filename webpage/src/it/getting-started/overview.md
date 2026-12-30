@@ -34,6 +34,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
 - Supporto per la **gerarchia dell'etichettatura alle note** e alle **sottocartelle delle note**
   - Includes moving and reorganizing subfolders with link updates and selective subfolder visibility
 - Optional **wiki-style note links** like `[[Note]]` with autocomplete, heading anchors, aliases, backlinks, and refactoring support
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - **Cifratura** opzionale delle note. Sistema AES-256 preinstallato, altrimenti puoi usare il tuo metodo di cifratura come **[Keybase.io](https://keybase.io/)** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) o **PGP** ([encryption-pgp.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml))
 - La **cartella delle note** può essere **scelta liberamente** (è possibile scegliere più cartelle delle note)
 - **La ricerca di parole parziali** nelle note è possibile e i risultati di essa sono evidenziati nelle note
@@ -52,7 +53,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
   - Includes **inline image previews**, **Markdown heading folding**, and optional hiding of Markdown formatting syntax
 - **Dark mode theme support** with live switching and custom **color modes** with their own **accent color**
 - **Supporto dei temi** per l'**evidenziazione della sintassi di Markdown**
-- Tutti i **pannelli possono essere posizionati dove vuoi**, possono anche essere **separati** o essere **impilati** (completamente agganciabili)
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - Supporto per **icone del tema freedesktop**, puoi usare QOwnNotes con le tue **icone desktop native** e con il tuo **tema desktop scuro** preferito
 - **Modalità senza distrazioni**, **Modalità a schermo intero** e **Modalità macchina da scrivere**
 - **Numeri di riga**

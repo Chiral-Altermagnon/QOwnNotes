@@ -22,6 +22,8 @@ features:
 footer: ارائه شده توسط پاتریزیو بکرله همراه با ❤️
 ---
 
+<ScreenshotCarousel featured />
+
 <RssBlock />
 
 <Poll />

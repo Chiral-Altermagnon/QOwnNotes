@@ -34,6 +34,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
 - دعم **الوسوم الهرمية للملاحظات** وكذلك **المجلدات الفرعية للملاحظات**
   - Includes moving and reorganizing subfolders with link updates and selective subfolder visibility
 - Optional **wiki-style note links** like `[[Note]]` with autocomplete, heading anchors, aliases, backlinks, and refactoring support
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - **تعمية** اختيارية للملاحظات؛ يتضمن التطبيق خوارزمية AES-256، لكن يمكنك استخدم طريقة تعمية مخصصة مثل **[Keybase.io](https://keybase.io/)** (انظر [encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) أو **PGP** (انظر [encryption-pgp.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml))
 - **مجلد الملاحظات** يمكن **اختياره بحرية** (يمكن اختيار مجلدات متعددة للملاحظات)
 - إمكانية **البحث بأجزاء الكلمات** في الملاحظات، وتظليل نتائج البحث فيها
@@ -52,7 +53,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
   - Includes **inline image previews**, **Markdown heading folding**, and optional hiding of Markdown formatting syntax
 - **Dark mode theme support** with live switching and custom **color modes** with their own **accent color**
 - **دعم السمات** في **تلوين ماركداون**
-- جميع **اللوحات تستطيع وضعها أينما شئت**؛ يمكن حتى جعلها **حرة طافية** أو **مرصوصة** (قابلة للتركيب)
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - دعم **أيقونات سمات فري دسكتوب**؛ يمكنك حتى استخدام QOwnNotes مع **أيقونات سطح مكتبك الأصيلة** و**سمة سطح مكتبك المظلمة** المفضلة
 - **الوضع الخالي من المشوشات**، **ووضع ملء الشاشة**، **ووضع الآلة الكاتبة**
 - **ترقيم السطور**

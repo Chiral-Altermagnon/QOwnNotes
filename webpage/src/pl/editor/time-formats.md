@@ -1,8 +1,6 @@
 # Formaty czasu
 
-Przy dodawaniu aktualnego czasu do notatki możesz użyć własnego formatu czasu.
-
-You can use this page to build a personal default time format. You can enter that string at _Note_ > _Settings_ > _Editor_ > _Insert current time_.
+Use the expressions below to build a date and time format for the _Insert current date and time_ action. Enter it in _Note_ > _Settings_ > _Editor_ > _Insert current date and time_. If you leave the format empty, the action inserts only the date in your system's short format.
 
 ## Wyrażenia dla daty
 

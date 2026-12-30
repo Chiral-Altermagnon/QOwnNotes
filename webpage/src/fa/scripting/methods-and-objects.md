@@ -279,6 +279,8 @@ You may want to take a look at the example [scribble.qml](https://github.com/pbe
  *                            custom action toolbar (default: false)
  * @param useInNoteListContextMenu if true use the action in the note list
  *                                 context menu (default: false)
+ * @param useInTagListContextMenu if true use the action in the Tags context
+ *                                menu (default: false)
  */
 void ScriptingService::registerCustomAction(QString identifier,
                                             QString menuText,
@@ -286,11 +288,12 @@ void ScriptingService::registerCustomAction(QString identifier,
                                             QString icon,
                                             bool useInNoteEditContextMenu,
                                             bool hideButtonInToolbar,
-                                            bool useInNoteListContextMenu);
+                                            bool useInNoteListContextMenu,
+                                            bool useInTagListContextMenu);
 ```
 
 ::: tip
-You can also assign local and global shortcuts to your custom actions in the _Shortcuts settings_.
+You can also assign local and global shortcuts to your custom actions in the _Shortcuts settings_. To jump to the custom actions section, select **Shortcuts…** next to **Search scripts** in the _Scripting settings_.
 :::
 
 ::: warning
@@ -1587,6 +1590,38 @@ script.log(script.selectedNotesIds());
 ```
 
 You may want to take a look at the example [export-notes-as-one-html.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/export-notes-as-one-html.qml).
+
+## Getting the selected tag IDs
+
+Call `script.selectedTagIds()` to get a list of the IDs of the tags currently selected in the **Tags** panel. It returns an empty list if no real tags are selected. **All notes** and **Untagged notes** are filters and are not included. Nested tags can share a name, so use `script.fetchTagById(id)` to get the corresponding `Tag` object (or `null` if the tag no longer exists). The object provides the tag's `name`, `parentId`, and linked `notes`.
+
+To show a custom action in the **Tags** context menu, set the final `useInTagListContextMenu` argument of [`registerCustomAction`](#registering-a-custom-action) to `true`. The action is shown in that context menu only when at least one real tag is selected. The `customActionInvoked` callback still receives just the action identifier.
+
+```qml
+import QtQml 2.0
+import QOwnNotesTypes 1.0
+
+Script {
+    function init() {
+        script.registerCustomAction("logSelectedTags", "Log selected tags",
+                                    "", "", false, true, false, true);
+    }
+
+    function customActionInvoked(identifier) {
+        if (identifier !== "logSelectedTags") {
+            return;
+        }
+
+        const ids = script.selectedTagIds();
+        for (let i = 0; i < ids.length; i++) {
+            const tag = script.fetchTagById(ids[i]);
+            if (tag) {
+                script.log(tag.name + " (" + tag.id + ")");
+            }
+        }
+    }
+}
+```
 
 ## راه اندازی منو اکشن
 

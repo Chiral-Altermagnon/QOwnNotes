@@ -5,6 +5,7 @@
 ### در پنجره اصلی
 
 - <kbd>N</kbd> + <kbd>Ctrl</kbd> یک یادداشت جدید با تاریخ و زمان کنونی براساس نام ایجاد می کند
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>N</kbd> + <kbd>⇧ Shift</kbd> + <kbd>Ctrl</kbd> یک یادداشت جدید در یک زبانه جدید ایجاد می کند
 - <kbd>F</kbd> + <kbd>⇧ Shift</kbd> + <kbd>Ctrl</kbd> به شما اجازه می دهد تا یادداشت ها را (براساس نام یادداشت و محتوای آن) جستجو کنید
 - <kbd>F</kbd> + <kbd>Alt</kbd> به شما امکان می دهد یادداشت ها را در همه زبانه ها یا زیر پوشه ها جستجو کنید
@@ -120,6 +121,7 @@
 ### در پنجره اصلی
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> یک یادداشت جدید با تاریخ و زمان کنونی در نام ایجاد می کند
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> یادداشت جدیدی در یک زبانه جدید ایجاد می کند
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> به شما اجازه می دهد تا یادداشت ها را (براساس نام یادداشت و محتوای آن) جستجو کنید
 - <kbd>F</kbd> + <kbd>⌃ Ctrl</kbd> به شما امکان می دهد یادداشت ها را در همه زبانه ها یا زیر پوشه ها جستجو کنید

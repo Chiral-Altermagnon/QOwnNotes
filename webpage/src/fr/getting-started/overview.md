@@ -34,6 +34,7 @@ Rejoignez notre [Groupe Telegram](https://t.me/QOwnNotes) pour discuter, apprend
 - Prise en charge du **balisage hiérarchique des notes** et des **sous-dossiers de notes**
   - Y compris le déplacement et la réorganisation des sous-dossiers avec mise à jour des liens ainsi que la visibilité ou non des sous-dossiers
 - **Liens de notes style-wiki** optionnels tels que `[[Note]]` avec complétion automatique, ancres de titres, alias, liens en retour et mises à jour automatiques
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - **Chiffrement** optionnel des notes. AES-256 est fourni par défaut, et vous pouvez utiliser des méthodes de chiffrement personnalisées comme **[Keybase.io](https://keybase.io/)** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) ou **PGP** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml))
 - Le **dossier de notes** peut être **librement choisi** (plusieurs dossiers de notes peuvent être utilisés)
 - **La recherche de parties de mots** dans les notes est possible et les résultats de la recherche sont mis en évidence dans les notes
@@ -52,7 +53,7 @@ Rejoignez notre [Groupe Telegram](https://t.me/QOwnNotes) pour discuter, apprend
   - Inclut des **aperçus d’image en-ligne**, **le repliement des titres Markdown** et le masquage optionnel de la syntaxe de formatage Markdown
 - **Prise en charge du thème sombre** avec activation/désactivation en temps réel et des **modes de couleurs** personnalisés avec leur propre **couleur d’accentuation**
 - **Prise en charge de la personnalisation des couleurs** pour la **mise en évidence de la syntaxe Markdown**
-- Tous les panneaux **peuvent être placés où vous voulez**, ils peuvent même **flotter** ou **s'empiler** (entièrement ancrable)
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - Prise en charge des **icônes de thème freedesktop**, vous pouvez utiliser QOwnNotes avec vos **icônes de bureau natives** et avec votre **thème de bureau sombre préféré**
 - **Mode sans distractions**, **mode plein écran** et **mode machine à écrire**
 - **Numéros de lignes**

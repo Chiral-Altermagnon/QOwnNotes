@@ -34,6 +34,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
 - Unterstützung für **hierarchische Notizschlagwörter** und **Notiz-Unterordner**
   - Includes moving and reorganizing subfolders with link updates and selective subfolder visibility
 - Optional **wiki-style note links** like `[[Note]]` with autocomplete, heading anchors, aliases, backlinks, and refactoring support
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - Optionale **Verschlüsselung** von Notizen, AES-256 ist eingebaut, oder Sie können personalisierte Verschlüsselungsmethoden wie **[Keybase.io](https://keybase.io/)** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) oder **PGP** ([encryption-pgp.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml)) benutzen
 - Der **Notizenordner** kann **frei gewählt** werden (mehrere Notizenordner können verwendet werden)
 - **Das Suchen von Wortstücken** in Notizen ist möglich und Suchergebnisse werden in den Notizen hervorgehoben
@@ -52,7 +53,7 @@ Join our [Telegram Group](https://t.me/QOwnNotes) to discuss, learn, and connect
   - Includes **inline image previews**, **Markdown heading folding**, and optional hiding of Markdown formatting syntax
 - **Dark mode theme support** with live switching and custom **color modes** with their own **accent color**
 - **Schemata-Unterstützung** für die Hervorhebung von **Markdown-Syntax**
-- Alle **Schaltflächen können platziert werden, wo immer Sie möchten**, sie können sogar **schweben** oder **gestapelt werden** (vollständig dockbar)
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - Unterstützung für **Freedesktop-Schemasymbole**. Sie können QOwnNotes mit Ihren **originalen Desktop-Symbolen** und mit Ihrem bevorzugten **dunklen Desktop-Design** verwenden
 - **Ablenkungsfreier Modus**, **Vollbildmodus** und **Schreibmaschinenmodus**
 - **Zeilennummern**

@@ -22,6 +22,8 @@ features:
 footer: Fatto con il ❤️ da Patrizio Bekerle
 ---
 
+<ScreenshotCarousel featured />
+
 <RssBlock />
 
 <Poll />

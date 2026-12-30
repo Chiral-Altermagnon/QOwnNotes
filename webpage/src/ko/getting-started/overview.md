@@ -34,6 +34,7 @@
 - **계층적 노트 태깅** 및 **노트 하위 폴더** 지원
   - 링크 업데이트와 선택적 하위 폴더 가시성을 통해 하위 폴더 이동 및 재구성 포함
 - 자동 완성, 제목 앵커, 별칭, 백링크 및 리팩토링 지원 기능을 갖춘 **위키 스타일 메모 링크**  (예: `[[Note]]`)를 선택적으로 사용할 수 있습니다
+- [**Note embeds**](markdown.md#note-embeds) like `![[Note]]` and `![[Note#Heading]]` show source content in the Markdown preview, independently of wiki-style link support. Put the embed on its own line or use **Insert → Insert note embed…** to pick a note or heading. Follow the source link to edit the embedded content.
 - 노트의 옵션인 ** 암호화 **가 내장되어 있거나, **[Keybase.io ](https://keybase.io/)** ([encryption-keybase.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-keybase.qml)) 또는 ** PGP** ([encryption-pgp.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/encryption-pgp.qml))와 같은 사용자 지정 암호화 방법을 사용할 수 있습니다
 - **노트 폴더**는 **자유롭게 선택**할 수 있습니다 (여러 개의 노트 폴더를 사용할 수 있음)
 - 노트에서 **단어의 일부를 검색**할 수 있으며 검색 결과가 노트에서 강조 표시됩니다
@@ -56,7 +57,7 @@
     - ** 들여쓰기 이미지 미리보기**, **마크다운 제목 접기**, 그리고 마크다운 형식 구문 숨기기 옵션이 포함되어 있습니다
 - **Dark mode theme support** with live switching and custom **color modes** with their own **accent color**
 - **마크다운 구문 강조**에 대한 **디밍 지원**
-- 모든 **패널은 원하는 위치에 배치**할 수 있으며, **플로팅** 또는 **스택** (완전 도킹 가능) 도 가능합니다
+- [Panels](/panels/) can be rearranged, floated, or stacked to fit your workspace
 - **무료 데스크톱 테마 아이콘 **을 지원하므로  **기본 바탕 화면 아이콘 ** 및 즐겨찾는 **어두운 바탕 화면 테마**와 함께 QOnNotes를 사용할 수 있습니다
 - **무장애 모드**, **전체 화면 모드** 및 **타이프라이터 모드**
 - **줄 번호**

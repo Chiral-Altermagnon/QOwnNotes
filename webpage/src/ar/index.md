@@ -22,6 +22,8 @@ features:
 footer: صنعه Patrizio Bekerle بكل حب ❤️
 ---
 
+<ScreenshotCarousel featured />
+
 <RssBlock />
 
 <Poll />

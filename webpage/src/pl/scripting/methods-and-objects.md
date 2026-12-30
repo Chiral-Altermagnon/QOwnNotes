@@ -264,33 +264,36 @@ Może zechcesz rzucić okiem na przykład [scribble.qml](https://github.com/pbek
 
 ```cpp
 /**
- * Rejestruje akcję niestandardową
+ * Registers a custom action
  *
- * @param identyfikator identyfikator akcji
- * @param menuText tekst widoczny w menu
- * @param buttonText tekst widoczny na przycisku
- * (żaden przycisk nie będzie widoczny, jeśli jest pusty)
- * @param icon ścieżka pliku ikony lub nazwa ikony motywu freedesktop
- * listę ikon znajdziesz tutaj:
- * https://specyfikacje.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html
- * @param useInNoteEditContextMenu jeśli true użyj akcji w edycji notatki
- * menu kontekstowe (domyślnie: false)
- * @param hideButtonInToolbar jeśli prawda, przycisk nie będzie pokazywany w
- * niestandardowy pasek narzędzi akcji (domyślnie: fałsz)
- * @param useInNoteListContextMenu jeśli true użyj akcji na liście notatek
- * menu kontekstowe (domyślnie: false)
+ * @param identifier the identifier of the action
+ * @param menuText the text shown in the menu
+ * @param buttonText the text shown in the button
+ *                   (no button will be viewed if empty)
+ * @param icon the icon file path or the name of a freedesktop theme icon
+ *             you will find a list of icons here:
+ *             https://specifications.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html
+ * @param useInNoteEditContextMenu if true use the action in the note edit
+ *                                 context menu (default: false)
+ * @param hideButtonInToolbar if true the button will not be shown in the
+ *                            custom action toolbar (default: false)
+ * @param useInNoteListContextMenu if true use the action in the note list
+ *                                 context menu (default: false)
+ * @param useInTagListContextMenu if true use the action in the Tags context
+ *                                menu (default: false)
  */
-void ScriptingService::registerCustomAction (identyfikator QString,
-                                            Menu QStringTekst,
-                                            Przycisk QStringTekst,
-                                            ikona QString,
+void ScriptingService::registerCustomAction(QString identifier,
+                                            QString menuText,
+                                            QString buttonText,
+                                            QString icon,
                                             bool useInNoteEditContextMenu,
                                             bool hideButtonInToolbar,
-                                            bool useInNoteListContextMenu);
+                                            bool useInNoteListContextMenu,
+                                            bool useInTagListContextMenu);
 ```
 
 ::: tip
-You can also assign local and global shortcuts to your custom actions in the _Shortcuts settings_.
+You can also assign local and global shortcuts to your custom actions in the _Shortcuts settings_. To jump to the custom actions section, select **Shortcuts…** next to **Search scripts** in the _Scripting settings_.
 :::
 
 ::: warning
@@ -1588,6 +1591,38 @@ script.log(script.selectedNotesIds());
 ```
 
 You may want to take a look at the example [export-notes-as-one-html.qml](https://github.com/pbek/QOwnNotes/blob/main/docs/scripting/examples/export-notes-as-one-html.qml).
+
+## Getting the selected tag IDs
+
+Call `script.selectedTagIds()` to get a list of the IDs of the tags currently selected in the **Tags** panel. It returns an empty list if no real tags are selected. **All notes** and **Untagged notes** are filters and are not included. Nested tags can share a name, so use `script.fetchTagById(id)` to get the corresponding `Tag` object (or `null` if the tag no longer exists). The object provides the tag's `name`, `parentId`, and linked `notes`.
+
+To show a custom action in the **Tags** context menu, set the final `useInTagListContextMenu` argument of [`registerCustomAction`](#registering-a-custom-action) to `true`. The action is shown in that context menu only when at least one real tag is selected. The `customActionInvoked` callback still receives just the action identifier.
+
+```qml
+import QtQml 2.0
+import QOwnNotesTypes 1.0
+
+Script {
+    function init() {
+        script.registerCustomAction("logSelectedTags", "Log selected tags",
+                                    "", "", false, true, false, true);
+    }
+
+    function customActionInvoked(identifier) {
+        if (identifier !== "logSelectedTags") {
+            return;
+        }
+
+        const ids = script.selectedTagIds();
+        for (let i = 0; i < ids.length; i++) {
+            const tag = script.fetchTagById(ids[i]);
+            if (tag) {
+                script.log(tag.name + " (" + tag.id + ")");
+            }
+        }
+    }
+}
+```
 
 ## Wywoływanie akcji menu
 

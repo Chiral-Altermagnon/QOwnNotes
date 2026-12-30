@@ -25,9 +25,9 @@ The application uses its **internal updater** to update itself. You can see the 
 
 ## هوم برو
 
-هوم برو در ۱ سپتامبر ۲۰۲۶ [بستهٔ رسمی QOwnNotes](https://formulae.brew.sh/cask/qownnotes) را غیرفعال کرد، چون بررسی‌های Gatekeeper را با موفقیت پشت سر نگذاشت. برای نصب مستقیم، از تصویر دیسک گیت‌هاب که در بالا معرفی شده است استفاده کنید.
+Homebrew disabled its [official QOwnNotes cask](https://formulae.brew.sh/cask/qownnotes) on September 1, 2026, because it failed Gatekeeper checks. For a direct install, use the GitHub disk image above.
 
-[مخزن شخص ثالث Open Tap](https://github.com/open-tap/homebrew-casks) بسته‌ای ارائه می‌کند که تصویر دیسک را از گیت‌هاب بارگیری می‌کند و هنگام نصب علامت قرنطینهٔ macOS را برمی‌دارد:
+The [third-party Open Tap repository](https://github.com/open-tap/homebrew-casks) offers a cask that downloads the GitHub disk image and removes macOS quarantine as part of installation:
 
 ```bash
 brew install --cask open-tap/casks/qownnotes

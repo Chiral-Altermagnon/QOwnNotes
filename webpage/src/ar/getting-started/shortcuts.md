@@ -5,6 +5,7 @@
 ### في النافذة الرئيسية
 
 - <kbd>Ctrl</kbd> + <kbd>N</kbd> يُنشئ ملاحظة جديدة، اسمها هو التاريخ والوقت الحاليين
+- <kbd>Ctrl</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> يُنشئ ملاحظة جديدة في علامة تبويب جديدة
 - <kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> يتيح لك البحث عن الملاحظات (بالاسم والمحتوى)
 - <kbd>Alt</kbd> + <kbd>F</kbd> يتيح لك البحث عن الملاحظات في جميع الوسوم والمجلدات الفرعية
@@ -120,6 +121,7 @@
 ### في النافذة الرئيسية
 
 - <kbd>⌘ Cmd</kbd> + <kbd>N</kbd> يُنشئ ملاحظة جديدة، اسمها هو التاريخ والوقت الحاليين
+- <kbd>⌘ Cmd</kbd> + <kbd>O</kbd> opens **Quick Open Note** for recent notes and fuzzy title or filename search across subfolders
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>N</kbd> يُنشئ ملاحظة جديدة في علامة تبويب جديدة
 - <kbd>⌘ Cmd</kbd> + <kbd>⇧ Shift</kbd> + <kbd>F</kbd> يتيح لك البحث عن الملاحظات (بالاسم والمحتوى)
 - <kbd>⌃ Ctrl</kbd> + <kbd>F</kbd> يتيح لك البحث عن الملاحظات في جميع الوسوم والمجلدات الفرعية

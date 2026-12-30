@@ -1,8 +1,6 @@
 # صيغ الوقت
 
-يمكنك استخدام صيغة الوقت التي تفضلها عند إدراج الوقت الحالي في الملاحظات.
-
-تساعدك هذه الصفحة في بناء صيغة وقت شخصية مخصصة ليستخدمها التطبيق عند إدراج الوقت الحالي. لاستخدام هذه الصيغة، افتح قائمة _ملاحظة_ > _الإعدادات_ > _المحرر_ > _إدراج الوقت الحالي_، ثم ضعها في خانة «صيغة الوقت».
+Use the expressions below to build a date and time format for the _Insert current date and time_ action. Enter it in _Note_ > _Settings_ > _Editor_ > _Insert current date and time_. If you leave the format empty, the action inserts only the date in your system's short format.
 
 ## تعبيرات التاريخ
 
@@ -47,10 +45,8 @@
 | `hh:mm:ss.zzz`     | 14:13:09.042                                    |
 | `h:m:s ap`         | 2:13:9 م                                        |
 
-::: tip
-معلومة ألقِ نظرة على [توثيق Qt (بالإنجليزية)](http://doc.qt.io/qt-5/qdatetime.html#toString) للمزيد من المعلومات عن صيغ الوقت.
-:::
+تساعدك هذه الصفحة في بناء صيغة وقت شخصية مخصصة ليستخدمها التطبيق عند إدراج الوقت الحالي. لاستخدام هذه الصيغة، افتح قائمة _ملاحظة_ > _الإعدادات_ > _المحرر_ > _إدراج الوقت الحالي_، ثم ضعها في خانة «صيغة الوقت».
 
 ::: tip
-إذا احتجت إلى عمليات أكثر تعقيدًا لإنتاج الوقت الحالي، فبرجاء النظر في إنشاء [إجراء مخصص](../scripting/methods-and-objects.md#registering-a-custom-action).
+معلومة ألقِ نظرة على [توثيق Qt (بالإنجليزية)](http://doc.qt.io/qt-5/qdatetime.html#toString) للمزيد من المعلومات عن صيغ الوقت.
 :::
